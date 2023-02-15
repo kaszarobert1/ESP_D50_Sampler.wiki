@@ -25,9 +25,9 @@
 
 <a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/ESP32FMSynthCircuit.png"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/ESP32FMSynthCircuit.png" width="780px" /></a>
 <h1>Sound sampes:</h1>
-<p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/esp32sample1.mp3">Sound Sample 1</a></p>
-<p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/esp32sample7.mp3">Sound Sample 2</a></p>
-<p><a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/sample/esp32sample3.mp3">Sound Sample 3</a></p>
+<p><a href="https://github.com/kaszarobert1/ESP_D50_Sampler/blob/master/d50sampler/Samples/rolandd50sampler1.mp3">Sound Sample 1</a></p>
+<p><a href="https://github.com/kaszarobert1/ESP_D50_Sampler/blob/master/d50sampler/Samples/rolandD50sampler2.mp3">Sound Sample 2</a></p>
+<p><a href="https://github.com/kaszarobert1/ESP_D50_Sampler/blob/master/d50sampler/Samples/rolandd50sampler3.mp3">Sound Sample 3</a></p>
 
 
 <h1>Pictures</h1>
