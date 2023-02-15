@@ -17,7 +17,7 @@
 <li>hd44780 compatible LCD Display just Hello D50 more :)</li>
 <li><a href="https://data.dynareg.se/breadandbutter/D05.html">Pach Editor</a> Compatible Sysex</li>
 <li>Sound Memory not implemented (16progmemory)</li>
-<li>Compatible <a href=https://github.com/kaszarobert1/-ESP32Fmsynth-/wiki></a>Polyphonic Fm synthesize</li>
+<li>Compatible with<a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/wiki">Polyphonic Fm synthesizer</a></li>
 <li>(If we are bored, we can listen to internet radio on it.)</li>
 </ul>
 <h1>SCHEMATIC DIAGRAM</h1>
