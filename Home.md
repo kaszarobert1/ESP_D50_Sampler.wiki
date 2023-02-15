@@ -15,7 +15,7 @@
 <li>Stereo Reverb engine</li>
 <li>Full midi controllability</li>
 <li>hd44780 compatible LCD Display just Hello D50 more :)</li>
-<li><a href="https://data.dynareg.se/breadandbutter/D05.html">Pach Editor</a>Compatible Sysex</li>
+<li><a href="https://data.dynareg.se/breadandbutter/D05.html">Pach Editor</a> Compatible Sysex</li>
 <li>Sound Memory not implemented (16progmemory)</li>
 <li>Compatible <a href=https://github.com/kaszarobert1/-ESP32Fmsynth-/wiki></a>Polyphonic Fm synthesize</li>
 <li>(If we are bored, we can listen to internet radio on it.)</li>
