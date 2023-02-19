@@ -27,7 +27,8 @@
 <h1>Sound sampes:</h1>
 <p><a href="https://github.com/kaszarobert1/ESP_D50_Sampler/blob/master/d50sampler/Samples/rolandd50sampler1.mp3">Sound Sample 1</a></p>
 <p><a href="https://github.com/kaszarobert1/ESP_D50_Sampler/blob/master/d50sampler/Samples/rolandD50sampler2.mp3">Sound Sample 2</a></p>
-<p><a href="https://github.com/kaszarobert1/ESP_D50_Sampler/blob/master/d50sampler/Samples/rolandd50sampler3.mp3">Sound Sample 3</a></p>
+<p><a href="https://github.com/kaszarobert1/ESP_D50_Sampler/blob/master/d50sampler/Samples/rolandD50sampler3.mp3">Sound Sample 3</a></p>
+<p><a href="https://github.com/kaszarobert1/ESP_D50_Sampler/blob/master/d50sampler/Samples/rolandD50sampler4.mp3">Sound Sample 4</a></p>
 
 
 <h1>Pictures</h1>
