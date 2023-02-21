@@ -5,15 +5,16 @@
 <ul>
 <li>4 PCM operators</li>
 <li>32 waveform, and pcmloops...</li>
-<li>TVA envelope. Sampleloop mode TVA-Off-ON.<mode
+<li>TVA envelope. Sampleloop mode TVA-Off-ON mode</li>
 <li>TVA Bias</li>
 <li>COARSE, FINE KeyFOLLOW</li>
 <li>SAMPLE BEGIN, SAMPLE END</li>
 <li>TVA Volume</li>
 <li>The device is polyphonic up to 6-x tones</li>
-<li>2 LFO NOT Implemented More</li>
+<li>Parametric LFO, start keysinc Mode</li>
 <li>2 Chorus engine</li>
 <li>Stereo Reverb engine</li>
+<li>Arpeggio, Midi clock sinchron</li>
 <li>Full midi controllability</li>
 <li>hd44780 compatible LCD Display just Hello D50 more :)</li>
 <li><a href="https://data.dynareg.se/breadandbutter/D05.html">Pach Editor</a> Compatible Sysex</li>
