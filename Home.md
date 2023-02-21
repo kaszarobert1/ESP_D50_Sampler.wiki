@@ -1,6 +1,6 @@
 <h1>Roland D50 CLONE with ESP32</h1>
-<img src="https://i0.wp.com/www.rolandus.com/blog/wp-content/uploads/2017/09/D-50_30th_Aniv-111_Ed.jpg"  width="565px"/>
-<img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer2.jpg"  width="565px"/>
+<img src="https://i0.wp.com/www.rolandus.com/blog/wp-content/uploads/2017/09/D-50_30th_Aniv-111_Ed.jpg"  width="565px" height="400"/>
+<img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer2.jpg"  width="565px" height="400"/>
 <h2>Abilities:</h2>
 <ul>
 <li>4 PCM operators</li>
