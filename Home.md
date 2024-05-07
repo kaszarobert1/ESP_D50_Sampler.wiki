@@ -69,6 +69,7 @@ Dimensions: 49.5 x 26 mm
 <li>5. Uses the PCM5102A DAC to work with the Raspberry Pi I2S interface</li>
 <li>6. Type: I2S DAC decoder.</li>
 <li>7. Model: PCM5102</li>
+<li>Web editor: [link:](https://kandoszki.edu.hu/kaszarobert/d50editor/)</li>
 </ul>
 <p>Applications:
 A/V receiver.
