@@ -17,7 +17,8 @@
 <li>Arpeggio, Midi clock sinchron</li>
 <li>Full midi controllability</li>
 <li>hd44780 compatible LCD Display just Hello D50 more :)</li>
-<li><a href="https://kandoszki.edu.hu/kaszarobert/d50editor/">Pach Editor</a> Compatible Sysex</li>
+<li><a href="https://kandoszki.edu.hu/kaszarobert/d50editor/">Pach Editor</a> Compatible Sysex. Special thanks to
+<a href= https://www.breadandbuttersounds.com/>www.breadandbuttersounds.com</a> for the source code!</li>
 <li>Sound Memory not implemented (16progmemory)</li>
 <li>Compatible with <a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/wiki">Polyphonic Fm synthesizer</a></li>
 <li>(If we are bored, we can listen to internet radio on it.)</li>
