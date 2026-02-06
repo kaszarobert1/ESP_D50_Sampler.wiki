@@ -3,7 +3,7 @@
 <img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/Hardwer2.jpg"  width="565px" height="340"/>
 <h2>Abilities:</h2>
 <ul>
-<li>4 PCM operators</li>
+<li>4 PCM or La operators</li>
 <li>32 waveform, and pcmloops...</li>
 <li>TVA envelope. Sampleloop mode TVA-Off-ON mode</li>
 <li>TVA Bias</li>
@@ -27,7 +27,6 @@
 <li>(If we are bored, we can listen to internet radio on it.)</li>
 </ul>
 <h1>SCHEMATIC DIAGRAM</h1>
-
 <a href="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/ESP32FMSynthCircuit.png"><img src="https://github.com/kaszarobert1/-ESP32Fmsynth-/blob/master/pictures/ESP32FMSynthCircuit.png" width="780px" /></a>
 <h1>Sound sampes:</h1>
 <p><a href="https://github.com/kaszarobert1/ESP_D50_Sampler/blob/master/d50sampler/Samples/rolandd50sampler1.mp3">Sound Sample 1</a></p>
