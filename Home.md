@@ -15,7 +15,7 @@
 <li>2 Chorus engine</li>
 <li>Stereo Reverb engine</li>
 <li>Arpeggio, Midi clock sinchron</li>
-<li>Linear arithmetic synthesis implemented<li>
+<li>Linear arithmetic synthesis implemented</li>
 <li>6 LFO implemented: PICH, TWF, PWM</li>
 <li>TWF Filter in PCM and LINEAR oscillators (No TVF ENVELOPE, and no PICH ENVELOPE)</li>
 <li>Full midi controllability</li>
