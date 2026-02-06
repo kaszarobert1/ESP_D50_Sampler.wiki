@@ -14,7 +14,7 @@
 <li>Parametric LFO, start keysinc Mode</li>
 <li>2 Chorus engine</li>
 <li>Stereo Reverb engine</li>
-<li>Arpeggio, Midi clock sinchron</li>
+<li>Arpeggio, Midi clock synchron</li>
 <li>Linear arithmetic synthesis implemented</li>
 <li>6 LFO implemented: PICH, TWF, PWM</li>
 <li>TWF Filter in PCM and LINEAR oscillators (No TVF ENVELOPE, and no PICH ENVELOPE)</li>
