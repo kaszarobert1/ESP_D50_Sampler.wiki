@@ -119,4 +119,5 @@ Applications Require 2VRMS audio output.
 
 <h1>Footnote</h1>
 <p><i>Special thanks to Jani János</i><p>
+<p>[facebookgroup](https://www.facebook.com/ESP32D50Synthesizer/)<p>
 
